@@ -7,7 +7,7 @@ import { GenericContractsDeclaration } from "~~/utils/scaffold-eth/contract";
 const deployedContracts = {
   11155111: {
     YourCollectible: {
-      address: "0xc0a7dafa08fa9155b670f251b6b72705a078f14a",
+      address: "0xf1b9f544ab327c924e8dbd9b994e549591dd6859",
       abi: [
         {
           inputs: [],
@@ -688,7 +688,7 @@ const deployedContracts = {
         renounceOwnership: "npm/@openzeppelin/contracts@5.7.0/access/Ownable.sol",
         transferOwnership: "npm/@openzeppelin/contracts@5.7.0/access/Ownable.sol",
       },
-      deployedOnBlock: 12127975,
+      deployedOnBlock: 12234833,
     },
   },
 } as const;

@@ -7,7 +7,7 @@ import { GenericContractsDeclaration } from "~~/utils/scaffold-eth/contract";
 const deployedContracts = {
   11155111: {
     Corn: {
-      address: "0xf6c03901864f772e4ccce30454f2f5918ea8c8db",
+      address: "0x4b308b9f8ae4fa3c499f9ea43bb7c1b937e2cdc4",
       abi: [
         {
           inputs: [],
@@ -445,10 +445,10 @@ const deployedContracts = {
         renounceOwnership: "npm/@openzeppelin/contracts@5.7.0/access/Ownable.sol",
         transferOwnership: "npm/@openzeppelin/contracts@5.7.0/access/Ownable.sol",
       },
-      deployedOnBlock: 12130974,
+      deployedOnBlock: 12234785,
     },
     CornDEX: {
-      address: "0x0506421c993b35ccf2a492852c1c2bea1241f099",
+      address: "0xf0dfa8a721c220891a63415df8ea122f3e351a00",
       abi: [
         {
           inputs: [
@@ -753,10 +753,10 @@ const deployedContracts = {
         },
       ],
       inheritedFunctions: {},
-      deployedOnBlock: 12130975,
+      deployedOnBlock: 12234786,
     },
     Lending: {
-      address: "0xf784a254c059dccb7c936923f5ce9219b97499c2",
+      address: "0x0df56c4126d0e4c12c93383d875e48636f7e8c32",
       abi: [
         {
           inputs: [
@@ -1227,10 +1227,10 @@ const deployedContracts = {
         renounceOwnership: "npm/@openzeppelin/contracts@5.7.0/access/Ownable.sol",
         transferOwnership: "npm/@openzeppelin/contracts@5.7.0/access/Ownable.sol",
       },
-      deployedOnBlock: 12130976,
+      deployedOnBlock: 12234787,
     },
     MovePrice: {
-      address: "0x0c8ade4231288524f974e805b7589fd67650a837",
+      address: "0x224955ca79589ee1ce8190d1a54c174c0fe950cf",
       abi: [
         {
           inputs: [
@@ -1271,7 +1271,7 @@ const deployedContracts = {
         },
       ],
       inheritedFunctions: {},
-      deployedOnBlock: 12130977,
+      deployedOnBlock: 12234788,
     },
   },
 } as const;
